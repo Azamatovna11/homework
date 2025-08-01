@@ -1,0 +1,165 @@
+.container-1{
+    width: 1680px;
+    height: 90px;
+
+}
+.container-1 ul{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 478px;
+    height: 19px;
+    top: 45px;
+    left: 345px;
+    position: absolute;
+
+}
+.container-2{
+    display: flex;
+    justify-content: space-evenly;
+}
+.container-3 {
+    display: flex;
+    justify-content: space-between;
+}
+
+header {
+  background: #fff;
+  padding: 12px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+
+.container-2 {
+  font-size: 14px;
+  margin-left: 10px;
+  text-decoration: none;
+}
+
+.container-4 button {
+  background: #007bff;
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* .box-1 h1{
+    width: 500px;
+    height: 181px;
+    top: 252px;
+    left: 140px;
+    font-weight: 600;
+    font-size: 52px;
+}
+.box-1 p{
+    height: 53px;
+    top: 431px;
+    left: 140px;
+    font-weight: 400;
+    font-size: 22px;
+}
+.box-1 button{
+    width: 200px;
+    height: 50px;
+    top: 509px;
+    left: 140px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    color: #3494c8;
+    background-color: #fff;
+}
+.box-2 {
+    width: 834px;
+    height: 532px;
+    top: 176px;
+    left: 704px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+} */
+.hero-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  background-color: #439aca;
+  width: 1400px;
+  height: 800px;
+}
+
+.hero-text h1{
+    width: 500px;
+    height: 181px;
+    top: 252px;
+    left: 140px;
+    font-weight: 600;
+    font-size: 52px;
+    color: #fff;
+}
+
+.hero-image {
+  flex: 1;
+  text-align: right;
+}
+
+.hero-image img {
+  max-width: 100%;
+  border-radius: 8px;
+}
+.hero-text button{
+    width: 200px;
+    height: 50px;
+    top: 509px;
+    left: 140px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    color: #3494c8;
+    background-color: #fff;
+}
+
+.box-svg{
+    width: 1401px;
+    height: 500px;
+    top: 984px;
+    left: 140px;
+}
+.about-1 h2{
+    width: 282px;
+    height: 46px;
+    top: 1580px;
+    left: 140px;
+    font-weight: 700;
+    font-size: 44px;
+}
+.about-2 p{
+    width: 564px;
+    height: 146px;
+    top: 1898px;
+    left: 168px;
+    font-weight: 600;
+    font-size: 19px;
+}
+.about-2 h1{
+    width: 273px;
+    height: 134px;
+    top: 1703px;
+    left: 339px;
+    font-weight: 500;
+    font-size: 128px;
+    color: #439aca;
+}
+.hero-text p{
+    color: #fff;
+}
